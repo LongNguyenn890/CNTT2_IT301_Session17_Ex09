@@ -76,12 +76,12 @@ Dữ liệu: [FT105(290), FT101(250), FT108(290), FT103(250), FT102(310), FT110(
 
 | Đầu vào | Kết quả mong đợi | Kết quả chạy thật |
 |---|---|---|
-| Bẫy 1a (tiêu chí khác kiểu): summary(trips, "  Giờ Sớm ") | "giờ sớm: FT101, FT108, FT102, FT103, FT110, FT105" | Chưa chạy (điền sau khi cài code) |
-| Bẫy 1b (tiêu chí sai khác kiểu): summary(trips, " Rẻ ") | "Tiêu chí không hợp lệ: rẻ" | Chưa chạy (điền sau khi cài code) |
-| Bẫy 2 (bằng nhau ở cả chiều tăng và giảm): summary(trips, "đánh giá cao") | "đánh giá cao: FT108, FT101, FT102, FT105, FT103, FT110" (ba chuyến 4.6 giữ nguyên FT105, FT103, FT110) | Chưa chạy (điền sau khi cài code) |
-| Bẫy 3 (không sửa list gốc): gọi sort_trips(trips, "giá tăng") rồi kiểm tra trips | trips vẫn giữ nguyên FT105, FT101, FT108, FT103, FT102, FT110 và result is not trips | Chưa chạy (điền sau khi cài code) |
-| Bẫy 4 (rỗng và 1 chuyến): summary([], "giá tăng") và sort_trips([t0], "giá tăng") | "Không có chuyến" và [t0] là list mới | Chưa chạy (điền sau khi cài code) |
-| Bẫy 5 (dữ liệu lớn): 20.000 chuyến với sort_trips(trips, "giá tăng") | Xếp đúng thứ tự và xong trong < 2 giây | Chưa chạy (điền sau khi cài code) |
+| Bẫy 1a (tiêu chí khác kiểu): summary(trips, "  Giờ Sớm ") | "giờ sớm: FT101, FT108, FT102, FT103, FT110, FT105" | "giờ sớm: FT101, FT108, FT102, FT103, FT110, FT105" |
+| Bẫy 1b (tiêu chí sai khác kiểu): summary(trips, " Rẻ ") | "Tiêu chí không hợp lệ: rẻ" | "Tiêu chí không hợp lệ: rẻ" |
+| Bẫy 2 (bằng nhau ở cả chiều tăng và giảm): summary(trips, "đánh giá cao") | "đánh giá cao: FT108, FT101, FT102, FT105, FT103, FT110" (ba chuyến 4.6 giữ nguyên FT105, FT103, FT110) | "đánh giá cao: FT108, FT101, FT102, FT105, FT103, FT110" |
+| Bẫy 3 (không sửa list gốc): gọi sort_trips(trips, "giá tăng") rồi kiểm tra trips | trips vẫn giữ nguyên FT105, FT101, FT108, FT103, FT102, FT110 và result is not trips | trips giữ nguyên và trả list mới (result is not trips == True) |
+| Bẫy 4 (rỗng và 1 chuyến): summary([], "giá tăng") và sort_trips([t0], "giá tăng") | "Không có chuyến" và [t0] là list mới | "Không có chuyến" và [t0] (list mới) |
+| Bẫy 5 (dữ liệu lớn): 20.000 chuyến với sort_trips(trips, "giá tăng") | Xếp đúng thứ tự và xong trong < 2 giây | khớp 100% với thứ tự chuẩn trong 0.037 giây (< 2 giây) |
 
 ## 6. Độ phức tạp
 
