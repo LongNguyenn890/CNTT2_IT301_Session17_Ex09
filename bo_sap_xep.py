@@ -20,7 +20,7 @@ def merge_sort_by(items, key):
     i = 0
     j = 0
     
-    while len(left) < i and len(right) < j:
+    while len(left) > i and len(right) > j:
         if key(left[i]) <= key(right[j]):
             result.append(left[i])
             i += 1
